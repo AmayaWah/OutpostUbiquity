@@ -8,6 +8,7 @@
 	var/row_options2 = " width='260px'"
 	var/row_options3 = " width='150px'"
 	var/datum/event_container/selected_event_container = null
+	var/show_schedule = FALSE // OutpostUbiquity edit: schedule tab (queued / running / fired events)
 
 /datum/controller/subsystem/events/proc/Interact(mob/living/user)
 
@@ -20,6 +21,11 @@
 /datum/controller/subsystem/events/proc/GetInteractWindow()
 	var/html = "<A align='right' href='byond://?src=\ref[src];refresh=1'>Refresh</A>"
 	html += "<A align='right' href='byond://?src=\ref[src];pause_all=[!CONFIG_GET(flag/allow_random_events)]'>Pause All - [CONFIG_GET(flag/allow_random_events) ? "Pause" : "Resume"]</A>"
+	// OutpostUbiquity edit begin - Event Schedule tab
+	html += "<A align='right' href='byond://?src=\ref[src];schedule=[!show_schedule]'>[show_schedule ? "Back to Manager" : "Event Schedule"]</A><br>"
+	if(show_schedule)
+		return html + GetScheduleHTML()
+	// OutpostUbiquity edit end
 
 	if(selected_event_container)
 		var/event_time = max(0, selected_event_container.next_event_time - world.time)
@@ -126,6 +132,75 @@
 
 	return html
 
+// OutpostUbiquity edit begin - Event Schedule tab. Lists what is queued, running and already fired. Nothing here predicts or rolls events.
+/datum/controller/subsystem/events/proc/GetScheduleHTML()
+	var/html = "<div class='block'>"
+	html += "<h2>Queued Events</h2>"
+	html += "Only events explicitly queued are named. Otherwise one is rolled from the rotation when the timer expires."
+	html += "<table[table_options]>"
+	html += "<tr><td[row_options1]>Severity</td><td[row_options2]>Event</td><td[row_options1]>Fires At</td><td[row_options1]>Fires In</td><td[row_options3]>Status</td></tr>"
+	for(var/severity = EVENT_LEVEL_MUNDANE to EVENT_LEVEL_MAJOR)
+		var/datum/event_container/EC = event_containers[severity]
+		var/datum/event_meta/EM = EC.next_event
+		var/status = "Counting down"
+		if(!GLOB.round_start_time)
+			status = "Round not started"
+		else if(!CONFIG_GET(flag/allow_random_events))
+			status = "Paused (all events)"
+		else if(EC.delayed)
+			status = "Paused"
+		html += "<tr>"
+		html += "<td>[GLOB.severity_to_string[severity]]</td>"
+		html += "<td>[EM ? EM.name : "<i>None queued (random at fire time)</i>"]</td>"
+		html += "<td>[EC.next_event_time ? worldtime2stationtime(max(EC.next_event_time, world.time)) : "Not set"]</td>"
+		html += "<td>[EC.next_event_time ? round(max(0, EC.next_event_time - world.time) / 600, 0.1) : "-"]</td>"
+		html += "<td>[status]</td>"
+		html += "</tr>"
+	html += "</table>"
+	html += "</div>"
+
+	html += "<div class='block'>"
+	html += "<h2>Running Events</h2>"
+	html += "<table[table_options]>"
+	html += "<tr><td[row_options1]>Severity</td><td[row_options2]>Event</td><td[row_options1]>Started At</td><td[row_options1]>Running For</td></tr>"
+	var/running = 0
+	for(var/datum/event/E in active_events)
+		if(!E.event_meta)
+			continue
+		running++
+		html += "<tr>"
+		html += "<td>[GLOB.severity_to_string[E.event_meta.severity]]</td>"
+		html += "<td>[E.event_meta.name]</td>"
+		html += "<td>[worldtime2stationtime(E.startedAt)]</td>"
+		html += "<td>[round((world.time - E.startedAt) / 600, 0.1)]</td>"
+		html += "</tr>"
+	html += "</table>"
+	if(!running)
+		html += "No events are running."
+	html += "</div>"
+
+	html += "<div class='block'>"
+	html += "<h2>Fired Events (newest first)</h2>"
+	html += "<table[table_options]>"
+	html += "<tr><td[row_options1]>Severity</td><td[row_options2]>Event</td><td[row_options1]>Started At</td><td[row_options1]>Ended At</td><td[row_options1]>Duration</td></tr>"
+	for(var/i = length(finished_events) to 1 step -1)
+		var/datum/event/E = finished_events[i]
+		if(!istype(E) || !E.event_meta)
+			continue
+		html += "<tr>"
+		html += "<td>[GLOB.severity_to_string[E.event_meta.severity]]</td>"
+		html += "<td>[E.event_meta.name]</td>"
+		html += "<td>[worldtime2stationtime(E.startedAt)]</td>"
+		html += "<td>[worldtime2stationtime(E.endedAt)]</td>"
+		html += "<td>[round((E.endedAt - E.startedAt) / 600, 0.1)]</td>"
+		html += "</tr>"
+	html += "</table>"
+	if(!length(finished_events))
+		html += "No events have fired yet."
+	html += "</div>"
+	return html
+// OutpostUbiquity edit end
+
 /datum/controller/subsystem/events/Topic(href, href_list)
 	if(..())
 		return
@@ -168,6 +243,8 @@
 		var/datum/event_meta/EM = E.event_meta
 		log_and_message_admins("has stopped the [GLOB.severity_to_string[EM.severity]] event '[EM.name]'.")
 		E.kill()
+	else if(href_list["schedule"]) // OutpostUbiquity edit
+		show_schedule = text2num(href_list["schedule"])
 	else if(href_list["view_events"])
 		selected_event_container = locate(href_list["view_events"])
 	else if(href_list["back"])
