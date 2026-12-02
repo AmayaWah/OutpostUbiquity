@@ -23,6 +23,8 @@
 	html += "<A align='right' href='byond://?src=\ref[src];pause_all=[!CONFIG_GET(flag/allow_random_events)]'>Pause All - [CONFIG_GET(flag/allow_random_events) ? "Pause" : "Resume"]</A>"
 	// OutpostUbiquity edit begin - Event Schedule tab
 	html += "<A align='right' href='byond://?src=\ref[src];schedule=[!show_schedule]'>[show_schedule ? "Back to Manager" : "Event Schedule"]</A><br>"
+	if(!event_containers) // SSevents builds this in Initialize(); the panel can be opened before that runs
+		return html + "<br>The event subsystem has not initialized yet. Hit Refresh once the server has finished starting up."
 	if(show_schedule)
 		return html + GetScheduleHTML()
 	// OutpostUbiquity edit end
