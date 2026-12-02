@@ -70,6 +70,13 @@ ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message",
 	var/mob/current = user.mob
 	if(!current)
 		return
+	// The context menu offers this verb on any atom and does not enforce the arg type, so check it ourselves.
+	if(!istype(R))
+		to_chat(user, span_warning("That isn't a radio."))
+		return
+	if(R.receive_range(PUB_FREQ, list(0)) <= -1)
+		to_chat(user, span_warning("That radio is off or can't receive the public frequency."))
+		return
 	// Prepare the message
 	var/voice_name = tgui_input_text(user, "Enter the name of the voice speaking", "Say Name","Unknown", MAX_NAME_LEN)
 	if(!voice_name)
@@ -89,7 +96,7 @@ ADMIN_VERB_AND_CONTEXT_MENU(creepyradiomessage, R_EVENT, "Creepy Radio Message",
 	// Transmit the message directly to the specific radio
 	var/unknown_message = message_to_multilingual(pick(list("crackles","buzzes","garbles"))) // If the message cannot be understood
 	var/datum/radio_frequency/connection = SSradio.return_frequency(PUB_FREQ)
-	Broadcast_Message(connection, current, FALSE, unknown_message, null, message_pieces, voice_name, voice_name, voice_name, voice_name, DATA_FAKE, 0, list(0), PUB_FREQ, speak_verb, list(R))
+	Broadcast_Message(connection, current, FALSE, unknown_message, null, message_pieces, voice_name, voice_name, voice_name, voice_name, DATA_FORCED, 0, list(0), PUB_FREQ, speak_verb, list(R))
 
 	// We don't need the rest of saycode. So we also need to log what was said as well.
 	current.log_talk(message, LOG_SAY, color="#c0c0c0")

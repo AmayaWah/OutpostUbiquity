@@ -55,6 +55,7 @@
 #define DATA_LOCAL		2 //Intercoms and SBRs
 #define DATA_ANTAG		3 //Antag interception
 #define DATA_FAKE		4 //Not from a real mob
+#define DATA_FORCED		5 //Only the forced radios list, no frequency-wide broadcast // OutpostUbiquity edit
 
 //singularity defines
 #define STAGE_ONE 	1

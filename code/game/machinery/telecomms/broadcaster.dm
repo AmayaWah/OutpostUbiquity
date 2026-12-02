@@ -394,7 +394,7 @@ GLOBAL_VAR_INIT(message_delay, 0) // To make sure restarting the recentmessages 
 
 	// --- Broadcast to ALL radio devices ---
 
-	else
+	else if(data != DATA_FORCED) // OutpostUbiquity edit: was plain else; DATA_FORCED only uses forced_radios
 
 		for (var/obj/item/radio/R in connection.devices["[RADIO_CHAT]"])
 			if(R.receive_range(display_freq, level) > -1)
