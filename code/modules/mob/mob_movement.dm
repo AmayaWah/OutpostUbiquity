@@ -376,7 +376,7 @@
 	var/incorporeal_speed = MIN_INCORP_DELAY
 
 
-client/verb/set_incorporeal_speed()
+/client/verb/set_incorporeal_speed()
 	set category = "OOC.Game Settings"
 	set name = "Set Incorporeal Speed"
 
