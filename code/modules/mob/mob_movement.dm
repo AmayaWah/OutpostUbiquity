@@ -375,14 +375,14 @@
 	var/is_leaving_belly = FALSE
 	var/incorporeal_speed = MIN_INCORP_DELAY
 
-/* Outpost 21 edit - Disable this, we all use a set speed
-/client/verb/set_incorporeal_speed()
+
+client/verb/set_incorporeal_speed()
 	set category = "OOC.Game Settings"
 	set name = "Set Incorporeal Speed"
 
 	var/input = tgui_input_number(usr, "Set an incorporeal movement delay between [MIN_INCORP_DELAY] (fastest) and [MAX_INCORP_DELAY] (slowest)", "Incorporeal movement speed", (MIN_INCORP_DELAY/world.tick_lag), MAX_INCORP_DELAY, MIN_INCORP_DELAY)
 	incorporeal_speed = input * world.tick_lag
-*/
+
 
 ///Process_Incorpmove
 ///Called by client/Move()
