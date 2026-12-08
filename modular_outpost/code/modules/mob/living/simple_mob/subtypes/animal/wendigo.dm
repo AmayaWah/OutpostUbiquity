@@ -7,9 +7,9 @@
 	icon_dead = "wendigo_dead"
 	pixel_x = -16
 	default_pixel_x = -16
-	maxHealth = 200
-	health = 200
-	melee_damage_lower = 15
+	maxHealth = 1200
+	health = 1200
+	melee_damage_lower = 25
 	melee_damage_upper = 30
 	attacktext = list("slashed", "clawed")
 	speak_emote = list("screeches")
