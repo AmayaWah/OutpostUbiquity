@@ -61258,7 +61258,6 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/unexplored/muriki/mountaineast)
 "lPp" = (
-/obj/structure/reagent_dispensers/water_cooler/full,
 /obj/effect/floor_decal/spline/plain{
 	dir = 10
 	},
@@ -61268,6 +61267,11 @@
 	dir = 1
 	},
 /obj/item/geiger/wall/west,
+/obj/structure/dogbed,
+/mob/living/simple_mob/vore/redpanda/blue{
+	name = "Ayama";
+	desc = "Blue, but still cute! This one has a collar and a nametag; 'Ayama'"
+	},
 /turf/simulated/floor/carpet/tealcarpet,
 /area/bridge/hallway)
 "lPz" = (
