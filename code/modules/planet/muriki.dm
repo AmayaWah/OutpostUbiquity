@@ -448,7 +448,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 			)
 	. = ..()
 
-/datum/weather/muriki/acid_rain/process_effects()
+/datum/weather/muriki/acid_rain/handle_weather_events()
 	..()
 	wet_plating(30)
 	fill_vats(10,40,8)
@@ -545,7 +545,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 				)
 	. = ..()
 
-/datum/weather/muriki/acid_storm/process_effects()
+/datum/weather/muriki/acid_storm/handle_weather_events()
 	..()
 	handle_lightning()
 	wet_plating(60)
@@ -650,7 +650,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 10
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpour/process_effects()
+/datum/weather/muriki/downpour/handle_weather_events()
 	..()
 	handle_lightning()
 	wet_plating(70)
@@ -714,7 +714,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 25
 	limits_vision = TRUE
 
-/datum/weather/muriki/downpourfatal/process_effects()
+/datum/weather/muriki/downpourfatal/handle_weather_events()
 	..()
 	handle_lightning()
 	wet_plating(60)
@@ -1119,7 +1119,7 @@ GLOBAL_DATUM(planet_muriki, /datum/planet/muriki)
 	shuttle_crash_chance = 3 // rare
 	limits_vision = TRUE
 
-/datum/weather/muriki/clear/hidden_evildarkness/process_effects()
+/datum/weather/muriki/clear/hidden_evildarkness/handle_weather_events()
 	. = ..()
 	if(!length(holder.our_planet.planet_floors))
 		return
