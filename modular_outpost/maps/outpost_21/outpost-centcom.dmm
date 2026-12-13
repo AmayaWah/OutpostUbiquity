@@ -7996,6 +7996,20 @@
 	icon_state = "milspec"
 	},
 /area/centcom/specops)
+"ars" = (
+/obj/effect/floor_decal/corner/grey{
+	dir = 5
+	},
+/obj/structure/sign/christmas/wreath,
+/turf/unsimulated/floor/steel{
+	icon_state = "tile_full";
+	color = "#385e60"
+	},
+/area/centcom/living)
+"art" = (
+/obj/structure/flora/tree/pine/xmas/presents,
+/turf/simulated/floor/wood/oak/panel,
+/area/centcom/living)
 "arv" = (
 /turf/simulated/shuttle/wall/dark,
 /area/vehicle_interior/heavyarmor_tank_C)
@@ -8005,7 +8019,8 @@
 /area/centcom/living)
 "ary" = (
 /obj/machinery/door/airlock/centcom/nameddorm{
-	name = "Amaya's Home"
+	name = "Amaya's Home";
+	req_one_access = null
 	},
 /turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
@@ -8037,6 +8052,7 @@
 /obj/fruitspawner/ambrosia,
 /obj/fruitspawner/ambrosia,
 /obj/fruitspawner/ambrosia,
+/obj/item/storage/bag/plants,
 /turf/simulated/floor/wood/oak/panel,
 /area/centcom/living)
 "arE" = (
@@ -8109,11 +8125,18 @@
 	pixel_y = 9
 	},
 /obj/structure/table/marble,
-/obj/item/storage/box/donkpockets/spicy{
-	pixel_x = -5;
-	pixel_y = 10
+/obj/item/storage/box/donkpockets/pizza{
+	pixel_x = -7;
+	pixel_y = -5
 	},
-/obj/item/storage/box/donkpockets/spicy,
+/obj/item/storage/box/donkpockets/pizza{
+	pixel_x = -7;
+	pixel_y = 9
+	},
+/obj/item/storage/box/donkpockets/berry{
+	pixel_x = -7;
+	pixel_y = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/centcom/living)
 "arR" = (
@@ -18037,19 +18060,6 @@
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /turf/simulated/floor/tiled/milspec,
 /area/specialty/redspace)
-"fEr" = (
-/obj/machinery/door/airlock/centcom{
-	name = "General Access";
-	req_access = list(101)
-	},
-/obj/effect/floor_decal/corner/grey{
-	dir = 10
-	},
-/turf/unsimulated/floor/steel{
-	icon_state = "tile_full";
-	color = "#385e60"
-	},
-/area/centcom/living)
 "fEB" = (
 /obj/effect/landmark/redspacemonsterspawn,
 /turf/simulated/floor/tiled/milspec,
@@ -35972,16 +35982,6 @@
 /obj/item/reagent_containers/food/snacks/lasagna,
 /turf/simulated/floor/wood,
 /area/centcom/restaurant)
-"pXX" = (
-/obj/machinery/door/airlock/centcom{
-	name = "General Access";
-	req_access = list(101)
-	},
-/turf/unsimulated/floor/steel{
-	icon_state = "tile_full";
-	color = "#385e60"
-	},
-/area/centcom/living)
 "pYi" = (
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 8
@@ -43846,19 +43846,6 @@
 	},
 /turf/simulated/floor/wood,
 /area/specialty/redspace)
-"uKi" = (
-/obj/machinery/door/airlock/centcom{
-	name = "General Access";
-	req_access = list(101)
-	},
-/obj/effect/floor_decal/corner/grey{
-	dir = 5
-	},
-/turf/unsimulated/floor/steel{
-	icon_state = "tile_full";
-	color = "#385e60"
-	},
-/area/centcom/living)
 "uKo" = (
 /obj/structure/table/glass,
 /obj/item/storage/box/cups,
@@ -54412,8 +54399,8 @@ asa
 asa
 asa
 aaw
-arS
 arM
+abV
 abV
 aas
 xAJ
@@ -54574,11 +54561,11 @@ asa
 asa
 asa
 aaw
-arM
+arS
 abV
 abV
 ary
-xAJ
+ars
 xxV
 tJx
 aas
@@ -54738,7 +54725,7 @@ asa
 ary
 abV
 abV
-abV
+art
 aas
 xAJ
 xxV
@@ -55550,9 +55537,9 @@ aaw
 gqN
 aaw
 aas
-uKi
-pXX
-fEr
+xAJ
+xxV
+tJx
 aas
 anu
 aaw
