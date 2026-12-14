@@ -153,6 +153,9 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/broken{
+	dir = 1
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "ar" = (
@@ -271,6 +274,7 @@
 /area/offworld/orbital/station/halls/lower/port)
 "aD" = (
 /obj/effect/floorbreak,
+/obj/random/maintenance,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "aE" = (
@@ -538,6 +542,11 @@
 /obj/machinery/hologram/holopad,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen)
+"bc" = (
+/obj/effect/floorbreak,
+/obj/random/junk,
+/turf/simulated/floor/wood/alt,
+/area/maintenance/orbital/lower/aft)
 "bd" = (
 /obj/machinery/computer/fusion_core_control{
 	id_tag = "Rust Fusion Core"
@@ -682,9 +691,6 @@
 "bo" = (
 /turf/simulated/wall/r_wall,
 /area/maintenance/orbital/lower/aft)
-"bp" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/xenoarcheology/blackhole)
 "bq" = (
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
@@ -1436,7 +1442,7 @@
 	dir = 5;
 	pixel_y = 10
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "cY" = (
 /obj/machinery/door/airlock/glass_external{
@@ -1461,7 +1467,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/port_airlock)
 "cZ" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/aux_equipment)
 "da" = (
 /obj/random/flashlight,
@@ -1920,6 +1926,10 @@
 /area/offworld/orbital/station/rust_backup_power)
 "ec" = (
 /obj/item/assembly/mousetrap/armed,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "ed" = (
@@ -1961,9 +1971,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
-"ek" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/station/rust_backup_power)
 "el" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/industrial/danger,
@@ -2771,7 +2778,7 @@
 /area/offworld/orbital/station/rust_core)
 "gi" = (
 /obj/structure/sign/department/engine,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "gj" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -5182,6 +5189,9 @@
 	name = "Station Intercom (General)";
 	pixel_y = 24
 	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kB" = (
@@ -5224,6 +5234,9 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/effect/floorbreak,
+/obj/structure/cable/green{
+	icon_state = "1-6"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "kE" = (
@@ -6137,7 +6150,7 @@
 	dir = 1;
 	pixel_y = -5
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "ma" = (
 /obj/structure/catwalk,
@@ -6243,6 +6256,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "mm" = (
@@ -6324,6 +6338,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "mu" = (
@@ -7457,6 +7472,14 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"oB" = (
+/obj/structure/cable/green,
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	RCon_tag = "PTL - XenoArch";
+	name = "SMES - XenoArch"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "oC" = (
 /obj/item/radio/intercom{
 	dir = 8;
@@ -9093,9 +9116,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
@@ -9113,11 +9133,11 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 10
 	},
-/obj/structure/cable/green{
-	icon_state = "2-8"
-	},
 /obj/effect/catwalk_plated,
 /obj/effect/floorbreak,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "ry" = (
@@ -9195,8 +9215,13 @@
 /area/offworld/orbital/station/rust_core)
 "rE" = (
 /obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/maintenance/common,
 /obj/structure/sign/christmas/wreath,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation"
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/offworld/orbital/station/halls/lower/port)
 "rF" = (
@@ -10570,7 +10595,7 @@
 /area/offworld/orbital/exterior/starboard_solars)
 "um" = (
 /obj/structure/sign/warning/nosmoking_2,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "un" = (
 /obj/machinery/door/airlock/glass,
@@ -10773,7 +10798,7 @@
 /obj/structure/sign/directions/engineering/gravgen{
 	dir = 1
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "uG" = (
 /obj/machinery/light,
@@ -11111,7 +11136,7 @@
 	dir = 1;
 	pixel_y = 6
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "vp" = (
 /obj/structure/sign/directions/evac{
@@ -11220,6 +11245,13 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/fore)
+"vz" = (
+/obj/structure/cable/green,
+/obj/machinery/power/terminal{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "vA" = (
 /obj/structure/window/phoronreinforced,
 /obj/structure/window/phoronreinforced{
@@ -11583,7 +11615,7 @@
 /area/offworld/orbital/station/rust_core)
 "wr" = (
 /obj/structure/sign/warning/deathsposal,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/blackhole)
 "ws" = (
 /obj/machinery/atmospherics/binary/pump{
@@ -12980,9 +13012,6 @@
 /obj/structure/trailblazer/red,
 /turf/simulated/floor/airless,
 /area/space)
-"yS" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/phoronics/pressure_release)
 "yT" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 8
@@ -13192,7 +13221,7 @@
 /area/offworld/orbital/phoronics/burn_chamber)
 "zk" = (
 /obj/structure/sign/warning/deathsposal,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/phoronics/pressure_release)
 "zl" = (
 /obj/structure/sink{
@@ -16390,9 +16419,6 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 5
 	},
@@ -16407,6 +16433,9 @@
 	dir = 8
 	},
 /obj/effect/floorbreak,
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "Eq" = (
@@ -17205,6 +17234,10 @@
 /obj/machinery/light/small{
 	dir = 1
 	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/fore)
 "FK" = (
@@ -17301,6 +17334,10 @@
 	c_tag = "REX - Research Hallway South";
 	dir = 8
 	},
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "FW" = (
@@ -17388,7 +17425,7 @@
 /area/offworld/orbital/station/halls/lower/port)
 "Ge" = (
 /obj/structure/sign/explosive,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/phoronics/breakroom)
 "Gf" = (
 /obj/machinery/camera/network/ai_sat{
@@ -18018,7 +18055,7 @@
 /turf/space,
 /area/space)
 "Hz" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "HA" = (
 /obj/machinery/power/thermoregulator,
@@ -18313,7 +18350,7 @@
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/orbital/lower/aft)
 "HU" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/xenoarcheology/tank_storage)
 "HV" = (
 /obj/machinery/door/firedoor/glass,
@@ -18478,7 +18515,7 @@
 /area/offworld/orbital/xenoarcheology/exp_prep)
 "Ij" = (
 /obj/structure/sign/department/engine,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "Ik" = (
 /obj/machinery/disposal,
@@ -18542,7 +18579,7 @@
 /obj/structure/sign/levels/engineering/gravgen{
 	pixel_y = -5
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "Is" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
@@ -19350,7 +19387,7 @@
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/grid,
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_backup_power)
 "JK" = (
 /obj/structure/cable/yellow{
@@ -19385,6 +19422,12 @@
 /obj/item/binoculars,
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/rust_control)
+"JN" = (
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "JO" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/yellow{
 	dir = 2
@@ -20713,7 +20756,7 @@
 /area/offworld/orbital/xenoarcheology)
 "LT" = (
 /obj/structure/sign/warning/radioactive,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "LU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -21066,9 +21109,6 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Mq" = (
-/obj/structure/cable/green{
-	icon_state = "1-8"
-	},
 /obj/structure/disposalpipe/junction{
 	dir = 1;
 	icon_state = "pipe-j2"
@@ -21080,9 +21120,12 @@
 	dir = 4
 	},
 /obj/structure/cable/green{
-	icon_state = "1-2"
+	icon_state = "4-8"
 	},
 /obj/effect/catwalk_plated,
+/obj/structure/cable/green{
+	icon_state = "2-4"
+	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/halls/lower/port)
 "Mr" = (
@@ -21094,6 +21137,9 @@
 	},
 /obj/effect/landmark/holiday_event_spawn,
 /obj/structure/sign/christmas/lights,
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Ms" = (
@@ -21433,9 +21479,6 @@
 "MX" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
@@ -21459,16 +21502,23 @@
 /obj/effect/floor_decal/corner/brown/bordercorner{
 	dir = 4
 	},
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
 "Na" = (
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/maintenance/common,
+/obj/structure/cable/green{
+	icon_state = "5-9"
+	},
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
 /obj/structure/sign/christmas/wreath{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techfloor/grid,
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation"
+	},
+/turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/halls/lower/port)
 "Nb" = (
 /obj/machinery/hologram/holopad,
@@ -21660,7 +21710,8 @@
 	icon_state = "0-2"
 	},
 /obj/machinery/power/smes/buildable/max_charge_max_output{
-	RCon_tag = "Power - Solars Orbital"
+	RCon_tag = "Power - Solars Orbital";
+	name = "PTL - Solar's"
 	},
 /turf/simulated/floor,
 /area/offworld/orbital/station/solar_control)
@@ -22511,6 +22562,9 @@
 /obj/structure/cable/green{
 	icon_state = "0-1"
 	},
+/obj/structure/cable/green{
+	icon_state = "0-2"
+	},
 /turf/simulated/floor/plating,
 /area/maintenance/orbital/lower/aft)
 "OU" = (
@@ -22537,7 +22591,7 @@
 /area/offworld/orbital/station/rust_core)
 "OW" = (
 /obj/structure/sign/warning/high_voltage,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/beam_emitter)
 "OX" = (
 /obj/machinery/door/firedoor/glass,
@@ -22621,9 +22675,6 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
 	},
@@ -22703,9 +22754,6 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/port)
-"Pv" = (
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/phoronics/gas_storage)
 "Pw" = (
 /turf/simulated/wall,
 /area/muriki/elevator/yardlower)
@@ -23343,9 +23391,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
-	},
-/obj/structure/cable/green{
-	icon_state = "4-8"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/aux{
 	dir = 4
@@ -24726,7 +24771,7 @@
 	dir = 8;
 	pixel_y = -5
 	},
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/lower/fore)
 "TB" = (
 /obj/structure/closet/radiation,
@@ -24840,7 +24885,7 @@
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/rust_entry)
 "TL" = (
-/turf/simulated/wall/r_wall/turfpack/station,
+/turf/simulated/wall,
 /area/offworld/orbital/station/grav_gen)
 "TM" = (
 /obj/machinery/power/port_gen/pacman/super,
@@ -24954,7 +24999,7 @@
 /area/offworld/orbital/station/grav_gen)
 "Ua" = (
 /obj/structure/sign/warning/radioactive,
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/halls/rust_entry)
 "Ub" = (
 /obj/structure/table/rack,
@@ -25107,7 +25152,7 @@
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen)
 "Uo" = (
-/turf/simulated/wall/r_wall,
+/turf/simulated/wall,
 /area/offworld/orbital/station/grav_gen_entry)
 "Up" = (
 /turf/simulated/wall/r_lead,
@@ -25543,17 +25588,41 @@
 /area/offworld/orbital/station/rust_core)
 "Va" = (
 /obj/structure/sign/warning/radioactive,
-/turf/simulated/wall/r_wall,
-/area/offworld/orbital/station/grav_gen_entry)
-"Vb" = (
-/turf/simulated/wall/r_wall/turfpack/station,
+/turf/simulated/wall,
 /area/offworld/orbital/station/grav_gen_entry)
 "Vc" = (
-/turf/simulated/wall/r_wall/turfpack/station,
-/area/space)
+/turf/simulated/wall,
+/area/offworld/orbital/phoronics)
 "Vd" = (
 /turf/simulated/mineral/ignore_cavegen,
 /area/space)
+"Ve" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vf" = (
+/obj/structure/cable/green{
+	icon_state = "6-9"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vg" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
+"Vh" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "6-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "Vi" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -25567,6 +25636,39 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/fore)
+"Vj" = (
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/aft)
+"Vk" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/cable/green{
+	icon_state = "1-6"
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
+"Vl" = (
+/obj/structure/disposalpipe/segment,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 1
+	},
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
+"Vm" = (
+/obj/random/junk,
+/obj/structure/cable/green{
+	icon_state = "1-4"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
 "Vn" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /obj/machinery/light{
@@ -25577,6 +25679,59 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Vo" = (
+/obj/structure/window/maintenance_panel{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/aft)
+"Vp" = (
+/obj/effect/floor_decal/borderfloor{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/lightgrey/border{
+	dir = 8
+	},
+/obj/effect/floor_decal/corner/black/border{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vq" = (
+/obj/effect/floorbreak,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vr" = (
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"Vs" = (
+/obj/structure/cable/green{
+	icon_state = "0-4"
+	},
+/obj/machinery/power/smes/buildable/max_charge_max_input{
+	name = "PTL - Phronics";
+	RCon_tag = "PTL - Phoronics"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"Vt" = (
+/obj/structure/cable/green{
+	icon_state = "5-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vu" = (
 /obj/structure/extinguisher_cabinet{
 	pixel_x = 5;
@@ -25601,6 +25756,13 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/halls/lower/central)
+"Vw" = (
+/obj/structure/cable/green{
+	icon_state = "0-5"
+	},
+/obj/machinery/power/terminal,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vx" = (
 /obj/structure/lattice,
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
@@ -25612,6 +25774,13 @@
 	},
 /turf/space,
 /area/offworld/orbital/exterior/emitter_cooling)
+"Vy" = (
+/obj/machinery/light/small,
+/obj/structure/cable/green{
+	icon_state = "4-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
 "Vz" = (
 /obj/structure/cable/cyan{
 	icon_state = "2-8"
@@ -25628,6 +25797,69 @@
 	},
 /turf/simulated/floor/tiled/techfloor,
 /area/offworld/orbital/station/grav_gen)
+"VA" = (
+/obj/structure/cable/green{
+	icon_state = "2-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VB" = (
+/obj/structure/cable/green{
+	icon_state = "1-10"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VC" = (
+/obj/structure/cable/green{
+	icon_state = "2-9"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VD" = (
+/obj/machinery/door/airlock/maintenance/engi{
+	name = "Engineering Substation"
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/starboard)
+"VE" = (
+/obj/effect/floor_decal/borderfloor/corner{
+	dir = 4
+	},
+/obj/effect/floor_decal/corner/lightgrey/bordercorner{
+	dir = 4
+	},
+/obj/structure/cable/green{
+	icon_state = "4-9"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/offworld/orbital/station/halls/lower/port)
+"VF" = (
+/obj/structure/window/maintenance_panel{
+	dir = 8
+	},
+/obj/structure/cable/green{
+	icon_state = "4-8"
+	},
+/turf/simulated/floor/plating,
+/area/offworld/orbital/station/halls/lower/port)
+"VG" = (
+/obj/structure/cable/green{
+	icon_state = "6-8"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/starboard)
+"VH" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VI" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "VJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
@@ -25637,6 +25869,14 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"VK" = (
+/obj/machinery/light/small,
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "VL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
@@ -25670,6 +25910,40 @@
 /obj/effect/floor_decal/industrial/outline/purple,
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/beam_emitter)
+"VP" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VQ" = (
+/obj/random/junk,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VR" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VS" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VT" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/item/assembly/mousetrap/armed,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
 "VU" = (
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/aux,
 /turf/simulated/floor/tiled/milspec,
@@ -25707,12 +25981,100 @@
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/offworld/orbital/station/rust_aux_tool_storage)
+"VW" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VX" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VY" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"VZ" = (
+/obj/random/junk,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wa" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "Wb" = (
 /obj/structure/cable/yellow{
 	icon_state = "6-8"
 	},
 /turf/simulated/floor/plating,
 /area/offworld/orbital/station/rust_core)
+"Wc" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/effect/landmark/step_trap,
+/obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
+"Wd" = (
+/obj/machinery/light/small{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"We" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wf" = (
+/obj/machinery/door/airlock/maintenance/int,
+/obj/item/beartrap{
+	anchored = 1;
+	deployed = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/techfloor/grid,
+/area/maintenance/orbital/lower/fore)
+"Wg" = (
+/obj/random/trash,
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
+"Wh" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/floor/plating,
+/area/maintenance/orbital/lower/fore)
 "Wj" = (
 /obj/item/assembly/mousetrap/armed,
 /turf/simulated/floor/plating,
@@ -38997,13 +39359,13 @@ Lg
 Lg
 Lg
 Lg
-bo
-bo
+iL
+iL
 HV
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
 iL
 iL
 LM
@@ -39165,7 +39527,7 @@ Ix
 Je
 IN
 Io
-bo
+iL
 eO
 iL
 iL
@@ -39327,7 +39689,7 @@ JL
 Jf
 IO
 Ip
-bo
+iL
 LH
 eO
 iL
@@ -39476,7 +39838,7 @@ bo
 bo
 bq
 LH
-bo
+iL
 Lg
 Lg
 Nx
@@ -39489,7 +39851,7 @@ JO
 Jg
 IP
 Iq
-bo
+iL
 LH
 LH
 ab
@@ -39651,7 +40013,7 @@ PN
 Jh
 IQ
 It
-bo
+iL
 LV
 iL
 iL
@@ -39813,7 +40175,7 @@ JQ
 Ji
 bv
 It
-bo
+iL
 LV
 iL
 bq
@@ -40461,7 +40823,7 @@ JS
 Jk
 Jj
 Iy
-bo
+iL
 bq
 bq
 rA
@@ -40623,7 +40985,7 @@ JT
 Jm
 rl
 Iz
-bo
+iL
 HB
 wG
 iL
@@ -40785,12 +41147,12 @@ JU
 PI
 Ix
 IA
-bp
-bp
-bp
+pG
+pG
+pG
 wr
-bp
-bo
+pG
+iL
 bq
 bo
 eW
@@ -40952,7 +41314,7 @@ HC
 wH
 wx
 jz
-bo
+iL
 bq
 bo
 eW
@@ -41276,7 +41638,7 @@ HF
 pG
 wE
 pG
-bo
+iL
 LH
 bo
 bo
@@ -41438,7 +41800,7 @@ HG
 pG
 wF
 pW
-bo
+iL
 LM
 bq
 bo
@@ -41593,14 +41955,14 @@ HU
 HU
 HU
 HU
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
 iL
 LH
 po
@@ -41671,9 +42033,9 @@ Uo
 Uo
 Uo
 Ua
-fA
-fA
-fA
+sw
+sw
+sw
 qb
 Wl
 hi
@@ -41755,7 +42117,7 @@ Lv
 KN
 Kb
 Jr
-bo
+iL
 ag
 bq
 bq
@@ -41917,7 +42279,7 @@ Lx
 KO
 Kc
 Js
-bo
+iL
 gv
 iL
 iL
@@ -42079,7 +42441,7 @@ Lz
 KP
 Kd
 Jt
-bo
+iL
 ab
 bq
 iL
@@ -42241,7 +42603,7 @@ LC
 KQ
 Ke
 Ju
-bo
+iL
 iL
 bq
 iL
@@ -42306,13 +42668,13 @@ Xb
 ex
 Ya
 Lh
-ek
-ek
+uS
+uS
 JJ
-ek
-ek
-qs
-qs
+uS
+uS
+sx
+sx
 Uo
 UU
 Up
@@ -42403,7 +42765,7 @@ LD
 KS
 Ke
 Jv
-bo
+iL
 iL
 LH
 Lq
@@ -42468,14 +42830,14 @@ sR
 sP
 pt
 nM
-qs
+sx
 sx
 ep
 sx
 cF
 cF
 cF
-Vb
+Uo
 UX
 UM
 UA
@@ -42483,7 +42845,7 @@ Up
 Ug
 TQ
 TG
-fw
+GU
 ne
 Ta
 Ww
@@ -42565,7 +42927,7 @@ LF
 KT
 Kh
 Jx
-bo
+iL
 iL
 iL
 LH
@@ -42630,7 +42992,7 @@ CS
 sP
 yi
 nN
-qs
+sx
 sx
 cN
 sx
@@ -42645,7 +43007,7 @@ TH
 TH
 TH
 TH
-fw
+GU
 sl
 Ta
 vy
@@ -42727,11 +43089,11 @@ HU
 HU
 HU
 HU
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
 bq
 bo
 bo
@@ -42807,7 +43169,7 @@ RC
 Ui
 TR
 TH
-fw
+GU
 wa
 Tc
 Ty
@@ -42954,11 +43316,11 @@ qk
 qk
 Dr
 Ne
-qs
-qs
-cN
-cR
-cR
+sx
+sx
+Wh
+VH
+VX
 sx
 sx
 TL
@@ -42969,7 +43331,7 @@ Us
 Uj
 TV
 TH
-fw
+GU
 CJ
 Tc
 lY
@@ -43055,7 +43417,7 @@ PB
 PF
 Ia
 HJ
-bo
+iL
 iL
 bq
 bo
@@ -43116,11 +43478,11 @@ et
 ht
 eZ
 nQ
-qs
-cN
-cN
 sx
-ba
+VI
+SM
+sx
+We
 cN
 sx
 TL
@@ -43131,7 +43493,7 @@ Ut
 Uk
 TW
 TJ
-fw
+GU
 yu
 Ll
 Vi
@@ -43217,7 +43579,7 @@ IW
 IG
 Ia
 HK
-bo
+iL
 iL
 bq
 bo
@@ -43278,8 +43640,8 @@ sq
 rj
 hs
 hs
-qs
-cN
+sx
+Nv
 sx
 sx
 qG
@@ -43343,7 +43705,7 @@ bV
 Rn
 pX
 kF
-jq
+VE
 Rd
 Rd
 kc
@@ -43379,7 +43741,7 @@ rz
 PG
 Pq
 HL
-bo
+iL
 iL
 ab
 bq
@@ -43440,8 +43802,8 @@ tM
 rj
 eW
 UY
-cN
-cN
+Wh
+SM
 sx
 fJ
 Nv
@@ -43493,8 +43855,8 @@ ia
 ox
 bx
 bx
-cB
-cB
+rS
+rS
 jw
 bs
 ci
@@ -43541,7 +43903,7 @@ If
 Kq
 Id
 HM
-bo
+iL
 iL
 iL
 gv
@@ -43602,7 +43964,7 @@ tN
 rj
 eW
 UY
-cN
+Nv
 sx
 sx
 fU
@@ -43617,7 +43979,7 @@ TJ
 TH
 TH
 TH
-fw
+GU
 yu
 Ta
 nc
@@ -43667,7 +44029,7 @@ Sm
 bs
 gA
 rK
-rG
+VF
 rG
 rG
 rG
@@ -43703,7 +44065,7 @@ IX
 II
 Pz
 HM
-bo
+iL
 iL
 bq
 ac
@@ -43764,7 +44126,7 @@ rj
 rj
 UY
 UY
-cN
+Nv
 cN
 sx
 fJ
@@ -43779,7 +44141,7 @@ TL
 TL
 TL
 TL
-fw
+GU
 aS
 Ta
 SW
@@ -43829,11 +44191,11 @@ SI
 bs
 gA
 rK
+VG
 OI
 OI
-OI
-OI
-OI
+Vw
+Vs
 rG
 fR
 Pl
@@ -43841,7 +44203,7 @@ tw
 ax
 Pd
 OT
-eO
+Vm
 iL
 iL
 iL
@@ -43865,7 +44227,7 @@ IY
 IJ
 PB
 HO
-bo
+iL
 iL
 LH
 bo
@@ -43925,8 +44287,8 @@ eW
 eW
 eW
 UY
-cN
-cN
+Wh
+SM
 cN
 sx
 fU
@@ -43935,12 +44297,12 @@ cN
 cN
 fU
 sx
-cN
-cN
-fJ
-cN
+VI
+VP
+VZ
+VP
 ec
-qs
+sx
 TA
 Th
 fF
@@ -43992,10 +44354,10 @@ bs
 gA
 rK
 OI
+VC
+VB
 OI
-OI
-OI
-OI
+Vt
 rG
 id
 QT
@@ -44003,7 +44365,7 @@ tm
 iL
 iL
 iL
-iL
+Vo
 iL
 iL
 Gb
@@ -44027,7 +44389,7 @@ If
 PH
 PE
 HQ
-bo
+iL
 LH
 LM
 bo
@@ -44087,7 +44449,7 @@ eW
 eW
 eW
 UY
-cN
+Nv
 sx
 sx
 sx
@@ -44097,11 +44459,11 @@ fU
 fJ
 cN
 sx
-cN
-qs
-qs
-qs
-ba
+Nv
+sx
+sx
+sx
+We
 qs
 XW
 so
@@ -44141,7 +44503,7 @@ ca
 RR
 Of
 OW
-cB
+rS
 Ij
 lL
 ci
@@ -44156,7 +44518,7 @@ rK
 rH
 rH
 OI
-Po
+Vy
 rG
 rG
 Gc
@@ -44165,7 +44527,7 @@ rs
 ro
 QK
 QG
-FX
+Vp
 FX
 FX
 Pu
@@ -44177,8 +44539,8 @@ Qo
 Qj
 Qc
 Np
-Np
-Np
+Vk
+Vg
 MX
 Mq
 LO
@@ -44189,7 +44551,7 @@ Jb
 IK
 Ig
 HR
-bo
+iL
 ac
 iL
 bo
@@ -44249,7 +44611,7 @@ eW
 eW
 eW
 UY
-cN
+Nv
 sx
 sx
 sx
@@ -44259,13 +44621,13 @@ cN
 cN
 cN
 sx
-cN
+Nv
 cF
 cF
-qs
-dA
-qs
-fw
+sx
+Wf
+sx
+GU
 dQ
 Td
 SY
@@ -44318,17 +44680,17 @@ bC
 kh
 rH
 OK
-OI
+VA
 rE
-ff
-QS
+Vr
+Vq
 rx
 rt
 QN
 EE
 EE
 Ep
-Ds
+Vl
 Ds
 Ds
 CQ
@@ -44351,7 +44713,7 @@ If
 IL
 Ii
 HJ
-bo
+iL
 gv
 iL
 bo
@@ -44411,9 +44773,9 @@ xM
 xM
 eW
 UY
-cN
-cN
-cN
+DJ
+VP
+lo
 sx
 cN
 fJ
@@ -44421,13 +44783,13 @@ cN
 cN
 cN
 sx
-cN
+Nv
 cF
-qs
-qs
-ba
 sx
-fw
+sx
+We
+sx
+GU
 aT
 Te
 SW
@@ -44478,7 +44840,7 @@ rH
 rH
 rH
 OK
-hl
+VD
 OI
 OI
 rG
@@ -44495,13 +44857,13 @@ Ga
 NX
 Nq
 FY
-yS
-yS
-yS
-yS
-yS
+Ag
+Ag
+Ag
+Ag
+Ag
 zk
-yS
+Ag
 rG
 Na
 rG
@@ -44513,7 +44875,7 @@ Jd
 IM
 Ik
 HS
-bo
+iL
 EB
 bq
 bo
@@ -44572,10 +44934,10 @@ xM
 xM
 xM
 xM
-Vc
-Vc
 UY
-cN
+UY
+UY
+Nv
 sx
 fS
 cN
@@ -44583,13 +44945,13 @@ fU
 cN
 fJ
 sx
-cN
-qs
-qs
-cN
-cN
+Nv
 sx
-fw
+sx
+VI
+VS
+sx
+GU
 sp
 Tf
 SW
@@ -44626,7 +44988,7 @@ uc
 ch
 RT
 jo
-cB
+rS
 rS
 rK
 rK
@@ -44643,39 +45005,39 @@ OI
 rH
 rH
 rH
-OH
-Pv
-Pv
-Pv
-Pv
-Pv
-jc
-jc
+rH
+EY
+EY
+EY
+EY
+EY
+Vc
+Vc
 Er
 Ej
 Ge
-zq
-zq
-zq
-yS
+FM
+FM
+FM
+Ag
 Bq
 Ag
 Ad
 zC
 zl
-yS
-MD
-eO
+Ag
+Vh
+Ve
 iL
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
-bo
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
+iL
 iL
 bq
 bo
@@ -44737,7 +45099,7 @@ xM
 xM
 Vd
 UY
-cN
+Nv
 sx
 sx
 sx
@@ -44745,13 +45107,13 @@ sx
 sx
 sx
 sx
-cN
-qs
-cN
-cN
+Nv
+sx
+VI
+VS
 sx
 sx
-fw
+GU
 eF
 em
 SW
@@ -44788,7 +45150,7 @@ jF
 RW
 RT
 Of
-cB
+rS
 rc
 ra
 qP
@@ -44805,7 +45167,7 @@ Rg
 OI
 Pf
 OI
-OH
+rH
 Fr
 lf
 Fl
@@ -44825,12 +45187,12 @@ AN
 Ae
 zD
 zn
-yS
-LM
-Lq
-iL
+Ag
 bq
-XC
+Vf
+JN
+oB
+iL
 aD
 an
 ag
@@ -44899,21 +45261,21 @@ xM
 xM
 Vd
 UY
-cN
-cN
-cN
-cN
-cN
-cN
-cN
-cN
-cN
-qs
-cR
-fw
-fw
-fw
-fw
+DJ
+VP
+VP
+VP
+VP
+VP
+VP
+VP
+SM
+sx
+Wg
+GU
+GU
+GU
+GU
 wa
 Tf
 Pm
@@ -44950,7 +45312,7 @@ jJ
 qE
 xw
 vO
-cB
+rS
 rT
 qw
 qw
@@ -44967,7 +45329,7 @@ rH
 rH
 rH
 hl
-OH
+rH
 Fx
 Fr
 Fm
@@ -44987,13 +45349,13 @@ Ag
 Af
 zE
 zl
-yS
-LH
+Ag
+bq
 ab
-OG
-eK
-eO
-eL
+JN
+vz
+iL
+bc
 XD
 df
 eR
@@ -45069,10 +45431,10 @@ UY
 UY
 UY
 UY
-qs
-qs
-cR
-fw
+sx
+sx
+Wg
+GU
 XW
 vd
 qN
@@ -45112,7 +45474,7 @@ ql
 mh
 cz
 vW
-cB
+rS
 re
 qW
 qW
@@ -45129,7 +45491,7 @@ rH
 OK
 Rg
 Pf
-OH
+rH
 Fz
 Fs
 Fo
@@ -45149,8 +45511,8 @@ AN
 Ae
 zF
 zp
-yS
-gv
+Ag
+Vj
 iL
 iL
 iL
@@ -45231,10 +45593,10 @@ eW
 eW
 eW
 qs
-qs
-cN
-cN
-fw
+sx
+VI
+VS
+GU
 wN
 wJ
 rP
@@ -45274,7 +45636,7 @@ nP
 tQ
 rU
 AM
-cB
+rS
 rf
 qq
 qq
@@ -45291,7 +45653,7 @@ rH
 kS
 rH
 rH
-OH
+rH
 FA
 Fu
 GA
@@ -45310,8 +45672,8 @@ Ag
 Ag
 Ag
 zG
-yS
-yS
+Ag
+Ag
 bq
 LH
 MB
@@ -45393,50 +45755,50 @@ eW
 eW
 eW
 qs
-cN
-cN
-fw
-fw
+VI
+VS
+GU
+GU
 wP
 wK
 GU
 GU
-fw
-fw
-fw
-fw
-fw
+GU
+GU
+GU
+GU
+GU
 uF
-fw
+GU
 Ij
 lZ
 MI
-cB
-cB
-cB
+rS
+rS
+rS
 sf
-cB
-cB
-cB
-cB
-cB
-cB
-cB
+rS
+rS
+rS
+rS
+rS
+rS
+rS
 Sw
 lO
 gU
-cB
-cB
+rS
+rS
 vo
-cB
-cB
-cB
+rS
+rS
+rS
 sf
-cB
-cB
-cB
-cB
-cB
+rS
+rS
+rS
+rS
+rS
 rg
 rb
 qX
@@ -45453,7 +45815,7 @@ rH
 Pf
 Ph
 OI
-OH
+rH
 FD
 QV
 Fp
@@ -45472,7 +45834,7 @@ Bw
 AP
 Ah
 zI
-zq
+FM
 iL
 iL
 iL
@@ -45555,15 +45917,15 @@ eW
 eW
 eW
 qs
-fJ
+VQ
 sx
-fw
+GU
 wR
 wQ
 wL
 th
 pk
-fw
+GU
 cF
 cF
 cF
@@ -45577,7 +45939,7 @@ QZ
 as
 cZ
 cB
-cB
+rS
 dk
 dk
 dk
@@ -45592,9 +45954,9 @@ Pn
 Pn
 rH
 rH
-OH
-OH
-OH
+rH
+rH
+rH
 rH
 rH
 rH
@@ -45615,7 +45977,7 @@ rH
 rH
 rH
 Oa
-OH
+rH
 FE
 Fv
 Fq
@@ -45717,15 +46079,15 @@ eW
 eW
 eW
 qs
-ba
+We
 sx
-fw
+GU
 wS
 jg
 wM
 tX
 pk
-fw
+GU
 sx
 sx
 sx
@@ -45777,7 +46139,7 @@ rH
 rH
 rH
 OI
-OH
+rH
 Gm
 Fw
 Fj
@@ -45797,12 +46159,12 @@ AR
 An
 zK
 zq
-xd
-xd
-xd
-xd
-xd
-xd
+FL
+FL
+FL
+FL
+FL
+FL
 EB
 iL
 XC
@@ -45879,19 +46241,19 @@ eW
 eW
 eW
 qs
-cN
-cN
-fw
-fw
-fw
-fw
-fw
-fw
-fw
-cN
-fJ
-cN
-cR
+DJ
+lo
+GU
+GU
+GU
+GU
+GU
+GU
+GU
+VI
+VZ
+VP
+VX
 sx
 cF
 cZ
@@ -45939,7 +46301,7 @@ OI
 OI
 OI
 Rg
-OH
+rH
 Fw
 Fw
 Fj
@@ -45964,7 +46326,7 @@ yx
 xY
 xv
 xk
-xd
+FL
 gv
 iL
 an
@@ -46042,26 +46404,26 @@ eW
 eW
 qs
 qs
-cN
-cN
-cN
+DJ
+VP
+lo
 sx
 sx
-dU
-IR
-dU
-cN
+Wd
+Wc
+Wa
+SM
 sx
 sx
-cN
+Nv
 sx
 sx
-qs
-qs
-qs
-qs
-qs
-qs
+sx
+sx
+sx
+sx
+sx
+sx
 sx
 sx
 dk
@@ -46101,16 +46463,16 @@ Pi
 rH
 rH
 rH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
-OH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
+rH
 DZ
 Qz
 Qu
@@ -46126,7 +46488,7 @@ yy
 xZ
 xx
 xl
-xd
+FL
 EB
 iL
 iL
@@ -46206,25 +46568,25 @@ eW
 qs
 qs
 qs
-cN
-cR
-cR
-cN
+DJ
+VH
+VH
+SM
 sx
 sx
 sx
 sx
 sx
-cR
-cN
+VY
+lo
 sx
 sx
 sx
-cN
-cR
-cR
-cN
-cN
+VI
+VH
+VH
+VP
+lo
 sx
 dk
 SJ
@@ -46243,7 +46605,7 @@ rH
 rH
 eW
 eW
-OH
+rH
 OI
 Ph
 OI
@@ -46272,8 +46634,8 @@ Ph
 OI
 EP
 OI
-OH
-OH
+rH
+rH
 DB
 CX
 Qu
@@ -46288,7 +46650,7 @@ yz
 ya
 xy
 xm
-xd
+FL
 LH
 LH
 iL
@@ -46378,15 +46740,15 @@ cF
 cF
 sx
 sx
-cN
-cN
+DJ
+lo
 sx
 FJ
-cN
-qs
+VS
 sx
 sx
-cN
+sx
+Nv
 sx
 dk
 mT
@@ -46405,7 +46767,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 Pi
 rH
 rH
@@ -46435,7 +46797,7 @@ rH
 rH
 OK
 Rg
-OH
+rH
 DC
 CY
 CB
@@ -46450,7 +46812,7 @@ yA
 yb
 xz
 xn
-xd
+FL
 bq
 bq
 iL
@@ -46541,14 +46903,14 @@ cF
 cF
 sx
 sx
-dz
-mZ
-cN
+VW
+VT
+VS
 sx
 sx
 cF
 sx
-cN
+Nv
 sx
 sx
 sx
@@ -46566,8 +46928,8 @@ eW
 eW
 eW
 eW
-OH
-OH
+rH
+rH
 Rg
 rH
 rH
@@ -46597,7 +46959,7 @@ rH
 rH
 rH
 cU
-OH
+rH
 DD
 CZ
 CD
@@ -46710,10 +47072,10 @@ sx
 cF
 cF
 sx
-fJ
+VQ
 sx
-cN
-cR
+VI
+VH
 mt
 ml
 aq
@@ -46728,7 +47090,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 OI
 Pi
@@ -46759,7 +47121,7 @@ rH
 rH
 EC
 OI
-OH
+rH
 DE
 Da
 CE
@@ -46872,9 +47234,9 @@ cF
 cF
 cF
 sx
-ba
-cN
-ep
+VR
+VP
+VK
 qs
 qs
 qs
@@ -46889,8 +47251,8 @@ eW
 eW
 eW
 eW
-OH
-OH
+rH
+rH
 OI
 rH
 rH
@@ -46921,7 +47283,7 @@ Pe
 Rg
 OI
 rH
-OH
+rH
 DF
 Da
 CF
@@ -47051,7 +47413,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 Ph
 cW
 rH
@@ -47083,7 +47445,7 @@ OI
 rH
 rH
 rH
-OH
+rH
 DL
 Db
 CG
@@ -47213,7 +47575,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 rH
 rH
@@ -47245,10 +47607,10 @@ PP
 rH
 Gg
 Rg
-OH
-OH
-OH
-OH
+rH
+rH
+rH
+rH
 Cf
 BH
 Qp
@@ -47375,7 +47737,7 @@ eW
 eW
 eW
 eW
-OH
+rH
 OI
 rH
 Pn
@@ -47537,7 +47899,7 @@ Px
 Px
 Px
 eW
-OH
+rH
 Qf
 rH
 Pn
@@ -47699,7 +48061,7 @@ MY
 iV
 Px
 eW
-OH
+rH
 OI
 rH
 rH
@@ -47861,7 +48223,7 @@ Ls
 Sh
 Px
 eW
-OH
+rH
 OI
 OI
 rH

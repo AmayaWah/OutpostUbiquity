@@ -33186,6 +33186,11 @@
 /obj/structure/sign/christmas/lights,
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/xenobioh)
+"bmg" = (
+/obj/item/gun/energy/gun/eluger,
+/obj/structure/closet/crate/wooden,
+/turf/simulated/floor/reinforced,
+/area/specialty/expie_clubhouse)
 "bmh" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -55032,6 +55037,7 @@
 	dir = 4
 	},
 /obj/effect/landmark/step_trap,
+/obj/random/junk,
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/spine/eng)
 "cfm" = (
@@ -55963,6 +55969,10 @@
 /obj/effect/step_trigger/dephase_shadekin,
 /obj/effect/floor_decal/milspec/color/silver/half{
 	dir = 8
+	},
+/obj/item/toy/plushie/expie/zillibar{
+	pixel_x = 5;
+	pixel_y = -4
 	},
 /turf/simulated/floor/tiled/milspec,
 /area/maintenance/oldbridge)
@@ -58605,6 +58615,9 @@
 	dir = 1;
 	name = "Common Channel";
 	pixel_y = 21
+	},
+/obj/machinery/light{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/white,
 /area/muriki/crew/dormaid)
@@ -107869,7 +107882,7 @@ bJz
 gWL
 gWL
 gWL
-bHD
+bWi
 gWL
 aNL
 aNL
@@ -108355,7 +108368,7 @@ gWL
 gWL
 gWL
 gWL
-bWi
+bHD
 gWL
 cfl
 gWL
@@ -108681,7 +108694,7 @@ aXP
 caM
 caL
 gWL
-bHD
+bNb
 cIe
 cis
 aQg
@@ -109167,7 +109180,7 @@ bOT
 csM
 bOH
 gWL
-bHD
+bWi
 gWL
 aQg
 biq
@@ -146869,7 +146882,7 @@ bbR
 aDI
 bjy
 amF
-amF
+bmg
 amE
 pmN
 pmN

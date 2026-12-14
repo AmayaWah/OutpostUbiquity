@@ -60,3 +60,7 @@ define_sanity_output.txt
 
 # .NET build output
 tools/tgs_test/obj/
+
+# Running OpenDream locally
+vorestation.json
+rust_g64.dll
