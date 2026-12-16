@@ -17,6 +17,16 @@
 	ai_holder_type = /datum/ai_holder/simple_mob/melee/wendigo
 	movement_sound = "heavystep" // heavy1/heavy2, see get_sfx
 
+	armor = list(melee = 25, bullet = 50, laser = 25, energy = 0, bomb = 100, bio = 100, rad = 100)
+	taser_kill = FALSE // tasers don't stun or hurt it
+	status_flags = CANPUSH // can't be stunned, weakened or paralysed
+
+	vore_active = TRUE
+	vore_escape_chance = 3 // most vore mobs use 5-10, this one is meant to be a nightmare to get out of
+	vore_escape_chance_absorbed = 5
+	vore_stomach_name = "Stomach"
+	vore_stomach_flavor = "WRITE YOUR DESCRIPTION HERE"
+
 /mob/living/simple_mob/creature/wendigo/Initialize(mapload)
 	. = ..()
 	RemoveElement(/datum/element/footstep, FOOTSTEP_MOB_SHOE, 1, -6) // drop the generic shoe steps, we make our own
