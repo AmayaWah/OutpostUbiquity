@@ -29565,6 +29565,13 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
+"bjk" = (
+/mob/living/simple_mob/vore/redpanda/blue{
+	name = "Ayama";
+	desc = "Blue, but still cute! This one has a collar and a nametag; 'Ayama'"
+	},
+/turf/simulated/floor/tiled/milspec,
+/area/bridge)
 "bjr" = (
 /obj/structure/disposalpipe/segment{
 	dir = 2;
@@ -61268,11 +61275,7 @@
 	dir = 1
 	},
 /obj/item/geiger/wall/west,
-/obj/structure/dogbed,
-/mob/living/simple_mob/vore/redpanda/blue{
-	name = "Ayama";
-	desc = "Blue, but still cute! This one has a collar and a nametag; 'Ayama'"
-	},
+/obj/structure/reagent_dispensers/water_cooler/full,
 /turf/simulated/floor/carpet/tealcarpet,
 /area/bridge/hallway)
 "lPz" = (
@@ -150804,7 +150807,7 @@ bhO
 bau
 bao
 rfZ
-rfZ
+bjk
 bbg
 aZm
 aZa
