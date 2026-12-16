@@ -23,7 +23,7 @@
 	description = "Switches to the help intent."
 
 /datum/keybinding/carbon/intent_one/down(client/user)
-	if(!iscarbon(user.mob))
+	if(!iscarbon(user.mob) && !isanimal(user.mob)) // OutpostUbiquity edit: simple mobs have intents too
 		return FALSE
 	user.mob.a_intent_change(I_HELP)
 	return TRUE
@@ -35,7 +35,7 @@
 	description = "Switches to the disarm intent."
 
 /datum/keybinding/carbon/intent_two/down(client/user)
-	if(!iscarbon(user.mob))
+	if(!iscarbon(user.mob) && !isanimal(user.mob)) // OutpostUbiquity edit: simple mobs have intents too
 		return FALSE
 	user.mob.a_intent_change(I_DISARM)
 	return TRUE
@@ -47,7 +47,7 @@
 	description = "Switches to the grab intent."
 
 /datum/keybinding/carbon/intent_three/down(client/user)
-	if(!iscarbon(user.mob))
+	if(!iscarbon(user.mob) && !isanimal(user.mob)) // OutpostUbiquity edit: simple mobs have intents too
 		return FALSE
 	user.mob.a_intent_change(I_GRAB)
 	return TRUE
@@ -59,7 +59,7 @@
 	description = "Switches to the harm intent."
 
 /datum/keybinding/carbon/intent_four/down(client/user)
-	if(!iscarbon(user.mob))
+	if(!iscarbon(user.mob) && !isanimal(user.mob)) // OutpostUbiquity edit: simple mobs have intents too
 		return FALSE
 	user.mob.a_intent_change(I_HURT)
 	return TRUE
