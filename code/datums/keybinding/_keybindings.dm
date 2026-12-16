@@ -15,9 +15,6 @@
 	if(LAZYLEN(hotkey_keys) && !LAZYLEN(classic_keys))
 		classic_keys = hotkey_keys.Copy()
 
-/// Keybindings only conflict with others in the same group, so cyborg and human binds can share keys.
-/datum/keybinding/proc/conflict_group()
-	return category == CATEGORY_ROBOT ? "robot" : "main"
 
 /datum/keybinding/proc/down(client/user)
 	return FALSE

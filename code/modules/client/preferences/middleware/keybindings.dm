@@ -12,7 +12,6 @@
 			"name" = kb.name,
 			"full_name" = kb.full_name,
 			"description" = kb.description,
-			"group" = kb.conflict_group(),
 			"default_keys" = kb.hotkey_keys || list(),
 			"weight" = kb.weight,
 		)))
@@ -55,15 +54,6 @@
 		return null
 	return kb
 
-/// Names of the other keybindings that would stop working if kb was bound to key.
-/datum/preference_middleware/keybindings/proc/get_conflicts(datum/keybinding/kb, key)
-	var/list/conflicts = list()
-	for(var/other_name in preferences.key_bindings[key])
-		var/datum/keybinding/other = GLOB.keybindings_by_name[other_name]
-		if(other && other != kb && other.conflict_group() == kb.conflict_group())
-			conflicts += other_name
-	return conflicts
-
 /datum/preference_middleware/keybindings/proc/unbind(key, kb_name)
 	if(!preferences.key_bindings[key])
 		return
@@ -71,10 +61,8 @@
 	if(!length(preferences.key_bindings[key]))
 		preferences.key_bindings -= key
 
-/// Binds kb to key, replacing whatever else is bound to that key.
+/// Binds kb to key, alongside anything else already bound to it.
 /datum/preference_middleware/keybindings/proc/bind(datum/keybinding/kb, key)
-	for(var/other_name in get_conflicts(kb, key))
-		unbind(key, other_name)
 	if(!(kb.name in preferences.key_bindings[key]))
 		preferences.key_bindings[key] += list(kb.name)
 
@@ -95,10 +83,6 @@
 		if(!(old_key in current_keys))
 			return FALSE
 	else if(length(current_keys) >= MAX_KEYS_PER_KEYBIND && !(new_key in current_keys))
-		return FALSE
-
-	// Only one action per key, so the UI has to confirm replacing before we do
-	if(length(get_conflicts(kb, new_key)) && !params["replace"])
 		return FALSE
 
 	if(old_key)

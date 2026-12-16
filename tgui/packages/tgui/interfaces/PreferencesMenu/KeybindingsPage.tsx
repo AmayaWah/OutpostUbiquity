@@ -10,7 +10,7 @@ import {
   Tooltip,
 } from 'tgui-core/components';
 
-import type { KeybindingEntry, PreferencesMenuData } from './data';
+import type { PreferencesMenuData } from './data';
 import { TabbedMenu } from './TabbedMenu';
 
 const MODIFIERS = ['Alt', 'Ctrl', 'Shift'];
@@ -111,13 +111,6 @@ type Capture = {
   oldKey?: string;
 };
 
-type Conflict = {
-  name: string;
-  key: string;
-  oldKey?: string;
-  conflictsWith: string[];
-};
-
 export const KeybindingsPage = (props) => {
   const { act, data } = useBackend<PreferencesMenuData>();
   const keybindings = data.keybindings ?? {};
@@ -125,39 +118,11 @@ export const KeybindingsPage = (props) => {
   const maxKeys = data.max_keys_per_keybind ?? 3;
 
   const [capture, setCapture] = useState<Capture | null>(null);
-  const [conflict, setConflict] = useState<Conflict | null>(null);
   const [confirmResetAll, setConfirmResetAll] = useState(false);
   const [search, setSearch] = useState('');
 
-  const entriesByName: Record<string, KeybindingEntry> = {};
-  for (const entries of Object.values(keybindings)) {
-    for (const entry of entries) {
-      entriesByName[entry.name] = entry;
-    }
-  }
-
   function submit(current: Capture, key: string) {
-    const entry = entriesByName[current.name];
-    // Only one action per key, among the ones that can be active at the same time
-    const conflictsWith = Object.entries(keysByName)
-      .filter(
-        ([name, keys]) =>
-          name !== current.name &&
-          entriesByName[name]?.group === entry?.group &&
-          keys.includes(key),
-      )
-      .map(([name]) => entriesByName[name]?.full_name ?? name);
-
-    if (conflictsWith.length) {
-      setConflict({
-        name: current.name,
-        key,
-        oldKey: current.oldKey,
-        conflictsWith,
-      });
-      return;
-    }
-
+    // Several actions can share a key, they all run when it is pressed
     act('set_keybind', {
       keybinding: current.name,
       key,
@@ -304,30 +269,6 @@ export const KeybindingsPage = (props) => {
 
   return (
     <>
-      {conflict && (
-        <Modal>
-          <Box mb={2}>
-            {prettyKey(conflict.key)} is already used by{' '}
-            <b>{conflict.conflictsWith.join(', ')}</b>. Binding it here will
-            unbind it from there.
-          </Box>
-          <Button
-            color="good"
-            onClick={() => {
-              act('set_keybind', {
-                keybinding: conflict.name,
-                key: conflict.key,
-                old_key: conflict.oldKey,
-                replace: true,
-              });
-              setConflict(null);
-            }}
-          >
-            Replace
-          </Button>
-          <Button onClick={() => setConflict(null)}>Cancel</Button>
-        </Modal>
-      )}
       {confirmResetAll && (
         <Modal>
           <Box mb={2}>Reset every keybinding to its default?</Box>

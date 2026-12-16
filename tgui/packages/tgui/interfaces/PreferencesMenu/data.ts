@@ -25,7 +25,6 @@ export type KeybindingEntry = {
   name: string;
   full_name: string;
   description: string;
-  group: string;
   default_keys: string[];
   weight: number;
 };
