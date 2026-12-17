@@ -15,7 +15,7 @@
 
 	activation_message="Your leg muscles pulsate."
 	primitive_expression_messages=list("dances around.")
-	excludes = list(/datum/trait/positive/unusual_running, /datum/trait/positive/hardy,/datum/trait/positive/hardy_extreme,/datum/trait/positive/hardy_plus, /datum/trait/positive/strength, /datum/trait/positive/strengthplus) // you best not be naruto running in this house //ChompEDIT: Actually excludes this things, also properly excludes the strength perks, otherwise you grab haste first then strength
+	excludes = list(/datum/trait/positive/unusual_running, /datum/trait/positive/strength, /datum/trait/positive/strengthplus) // you best not be naruto running in this house //ChompEDIT: Actually excludes this things, also properly excludes the strength perks, otherwise you grab haste first then strength
 
 /datum/trait/positive/unusual_running
 	name = "Unusual Gait"
@@ -84,7 +84,7 @@
 	desc = "Allows you to carry heavy equipment with less slowdown."
 	cost = 1
 	var_changes = list("item_slowdown_mod" = 0.5)
-	excludes = list(/datum/trait/positive/hardy_extreme,/datum/trait/positive/hardy_plus,/datum/trait/positive/speed_fast)
+	excludes = list(/datum/trait/positive/hardy_extreme,/datum/trait/positive/hardy_plus)
 	custom_only = FALSE
 	banned_species = list(SPECIES_ALRAUNE, SPECIES_TESHARI, SPECIES_UNATHI, SPECIES_DIONA, SPECIES_PROMETHEAN, SPECIES_PROTEAN) //Either not applicable or buffs are too strong
 
@@ -93,7 +93,7 @@
 	desc = "Allows you to carry heavy equipment with almost no slowdown."
 	cost = 2
 	var_changes = list("item_slowdown_mod" = 0.25)
-	excludes = list(/datum/trait/positive/speed_fast,/datum/trait/positive/hardy_extreme,/datum/trait/positive/hardy) // CHOMPEdit: Prevents Haste + Hardy being taken together.
+	excludes = list(/datum/trait/positive/hardy_extreme,/datum/trait/positive/hardy) // CHOMPEdit: Prevents Haste + Hardy being taken together.
 	banned_species = list(SPECIES_ALRAUNE, SPECIES_TESHARI, SPECIES_UNATHI, SPECIES_DIONA, SPECIES_PROMETHEAN, SPECIES_PROTEAN) //Either not applicable or buffs are too strong
 	custom_only = FALSE
 
@@ -836,7 +836,7 @@
 	desc = "Allows you to carry heavy equipment with no slowdown at all."
 	cost = 3
 	var_changes = list("item_slowdown_mod" = 0.0)
-	excludes = list(/datum/trait/positive/speed_fast,/datum/trait/positive/hardy,/datum/trait/positive/hardy_plus)
+	excludes = list(/datum/trait/positive/hardy,/datum/trait/positive/hardy_plus)
 
 /datum/trait/positive/hardy_weakspecies
 	name = "Unusually Hardy"
