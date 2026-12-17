@@ -41,7 +41,7 @@
 	return TRUE
 
 /datum/keybinding/admin/chat/proc/prompt_message(client/user)
-	var/message = tgui_input_text(user, "Message:", prompt_title)
+	var/message = tgui_input_text(user, "Message:", prompt_title, encode = FALSE) // OutpostUbiquity edit: the admin say verbs sanitize() it themselves; encoding here double-encoded < > &
 	if(message)
 		SSadmin_verbs.dynamic_invoke_verb(user, admin_verb_type, message)
 
