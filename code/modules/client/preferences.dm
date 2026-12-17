@@ -103,6 +103,7 @@ GLOBAL_LIST_EMPTY(preferences_datums)
 
 /datum/preferences/New(client/C)
 	client = C
+	key_bindings = get_default_keybindings() // OutpostUbiquity edit: start from the default keys; a saved list replaces this in load_early_prefs()
 
 	for(var/middleware_type in subtypesof(/datum/preference_middleware))
 		middleware += new middleware_type(src)
