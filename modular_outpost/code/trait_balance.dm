@@ -127,7 +127,7 @@
 	var_changes = null
 
 /datum/trait/positive/shapeshifting
-	hidden = TRUE // Changeling gameplay infringement
+	hidden = FALSE // Changeling gameplay infringement
 
 /datum/trait/positive/endurance_high
 	banned_species = list(SPECIES_TESHARI, SPECIES_UNATHI, SPECIES_SHADEKIN_CREW, SPECIES_SHADEKIN) // Consistant restriction list
