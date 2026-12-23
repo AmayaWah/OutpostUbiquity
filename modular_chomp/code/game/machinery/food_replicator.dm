@@ -42,7 +42,7 @@
 		if(container)
 			container.forceMove(T)
 			container = null
-	QDEL_NULL_LIST(products)
+	QDEL_LIST(products)
 	return ..()
 
 /obj/machinery/food_replicator/attack_hand(mob/user as mob)

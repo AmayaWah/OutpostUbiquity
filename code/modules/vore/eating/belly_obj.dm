@@ -91,7 +91,8 @@
 	var/count_items_for_sprite = FALSE
 	var/item_multiplier = 1
 	var/health_impacts_size = TRUE
-	var/resist_triggers_animation = TRUE
+	var/resist_triggers_animation = SQUIRM_NORMAL
+	var/tmp/static/list/resist_modes = list(SQUIRM_NONE,SQUIRM_NORMAL,SQUIRM_ABSORB,SQUIRM_BOTH)
 	var/size_factor_for_sprite = 1
 	var/belly_sprite_to_affect = "stomach"
 	var/datum/sprite_accessory/tail/tail_to_change_to = FALSE
@@ -901,8 +902,7 @@
 		M.tf_mob_holder.enabled = TRUE
 		M.tf_mob_holder.loc = M.loc
 		M.tf_mob_holder.forceMove(M.loc)
-		QDEL_LIST_NULL(M.tf_mob_holder.vore_organs)
-		M.tf_mob_holder.vore_organs = list()
+		QDEL_LIST(M.tf_mob_holder.vore_organs)
 		M.tf_mob_holder.mob_belly_transfer(M)
 
 	if(M.tf_mob_holder)
