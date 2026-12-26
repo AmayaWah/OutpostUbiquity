@@ -19,8 +19,8 @@
 		if("delta")	set_light(l_range = 4, l_power = 0.9, l_color = "#FF6633")
 	set_picture("status_display_[newlevel]")
 
-/obj/structure/prop/fake_status_display/proc/set_picture()
-	add_overlay(image('icons/obj/status_display.dmi', icon_state=state))
+/obj/structure/prop/fake_status_display/proc/set_picture(picture_state)
+	add_overlay(image('icons/obj/status_display.dmi', icon_state=picture_state))
 
 /obj/structure/prop/fake_status_display/Destroy()
 	cut_overlays()
