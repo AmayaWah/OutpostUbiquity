@@ -12273,9 +12273,6 @@
 /turf/simulated/floor/wood/broken,
 /area/maintenance/civ/south)
 "awj" = (
-/obj/effect/auto_crayon{
-	icon_state = "water"
-	},
 /obj/structure/sign/christmas/lights{
 	dir = 1
 	},
@@ -29865,15 +29862,6 @@
 "bff" = (
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/pool)
-"bfg" = (
-/obj/effect/auto_crayon{
-	icon_state = "companion"
-	},
-/obj/effect/auto_crayon{
-	icon_state = "depart"
-	},
-/turf/simulated/floor/tiled,
-/area/maintenance/oldbridge)
 "bfh" = (
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
@@ -33720,6 +33708,12 @@
 /obj/effect/floorbreak,
 /turf/simulated/floor/plating,
 /area/engineering/trammaint)
+"bmU" = (
+/obj/effect/floor_decal/borderfloor,
+/obj/structure/sign/christmas/lights,
+/obj/item/flame/candle/everburn,
+/turf/simulated/floor/tiled,
+/area/maintenance/oldbridge)
 "bmV" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
@@ -48024,13 +48018,6 @@
 /obj/machinery/hologram/holopad,
 /turf/simulated/floor/tiled/dark/turfpack/muriki,
 /area/engineering/refinery/tankstorage)
-"bPV" = (
-/obj/item/assembly/mousetrap/armed,
-/obj/effect/floor_decal/borderfloor,
-/obj/effect/floor_decal/corner/orange/border,
-/obj/structure/sign/christmas/lights,
-/turf/simulated/floor/tiled,
-/area/maintenance/oldbridge)
 "bPW" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -50614,9 +50601,6 @@
 	},
 /obj/effect/floor_decal/corner/orange/border{
 	dir = 10
-	},
-/obj/effect/auto_crayon{
-	icon_state = "survival"
 	},
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
@@ -60089,16 +60073,6 @@
 /obj/random/trash,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/maintenance/cave)
-"cte" = (
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/obj/random/junk,
-/turf/simulated/floor/tiled,
-/area/maintenance/oldbridge)
 "ctf" = (
 /obj/structure/window/maintenance_panel{
 	dir = 4
@@ -61506,8 +61480,8 @@
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/mine/unexplored/muriki/cave/cargo)
 "cwB" = (
-/obj/structure/door_assembly/door_assembly_med,
 /obj/structure/sign/christmas/wreath,
+/obj/machinery/door/airlock/medical,
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
 "cwC" = (
@@ -66460,10 +66434,6 @@
 	dir = 8;
 	pixel_x = 30
 	},
-/turf/simulated/floor/tiled/old_tile/turfpack/muriki,
-/area/maintenance/oldbridge)
-"cIn" = (
-/obj/effect/floorbreak,
 /turf/simulated/floor/tiled/old_tile/turfpack/muriki,
 /area/maintenance/oldbridge)
 "cIo" = (
@@ -74696,10 +74666,10 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/structure/door_assembly/door_assembly_eng,
 /obj/structure/sign/christmas/wreath{
 	dir = 4
 	},
+/obj/machinery/door/airlock/engineering,
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
 "dWL" = (
@@ -75953,7 +75923,6 @@
 /obj/machinery/door/airlock/glass_command{
 	req_one_access = null
 	},
-/obj/item/tape/police,
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
 "fzx" = (
@@ -77387,13 +77356,6 @@
 /obj/structure/catwalk,
 /turf/simulated/floor/plating/turfpack/muriki,
 /area/maintenance/spine/civ)
-"hyR" = (
-/obj/structure/grille,
-/obj/structure/window/reinforced/full/holiday,
-/obj/machinery/door/firedoor/glass,
-/obj/item/tape/police,
-/turf/simulated/floor/plating,
-/area/maintenance/oldbridge)
 "hzt" = (
 /turf/unsimulated/wall/planetary/muriki,
 /area/mine/unexplored/muriki/cave/west)
@@ -77857,14 +77819,6 @@
 	},
 /turf/simulated/floor/wood/alt/broken,
 /area/maintenance/oldbridge)
-"ijj" = (
-/obj/structure/grille,
-/obj/machinery/door/firedoor/glass,
-/obj/item/material/shard,
-/obj/item/material/shard,
-/obj/item/tape/police,
-/turf/simulated/floor/plating,
-/area/maintenance/oldbridge)
 "ijt" = (
 /obj/machinery/atmospherics/pipe/simple/visible/red,
 /obj/machinery/meter,
@@ -77880,7 +77834,6 @@
 /obj/machinery/door/firedoor/glass,
 /obj/structure/grille/broken,
 /obj/item/material/shard,
-/obj/item/stack/rods,
 /obj/item/stack/rods,
 /turf/simulated/floor/plating,
 /area/maintenance/oldbridge)
@@ -78900,6 +78853,7 @@
 /obj/item/pen/crayon/marker/red,
 /obj/effect/floor_decal/borderfloor,
 /obj/structure/sign/christmas/lights,
+/obj/item/flame/candle/everburn,
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
 "jsm" = (
@@ -83965,7 +83919,6 @@
 /obj/machinery/alarm/alarms_hidden{
 	pixel_y = 32
 	},
-/obj/item/pen/crayon/marker/blue,
 /obj/effect/floor_decal/borderfloor{
 	dir = 9
 	},
@@ -84210,10 +84163,6 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
 /turf/simulated/floor/tiled/dark/turfpack/muriki,
 /area/engineering/refinery/tankstorage)
-"qgn" = (
-/obj/item/flame/candle/everburn,
-/turf/simulated/floor/tiled,
-/area/maintenance/oldbridge)
 "qgN" = (
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
@@ -85743,7 +85692,6 @@
 /obj/effect/floor_decal/corner/orange/border{
 	dir = 6
 	},
-/obj/random/junk,
 /obj/structure/sign/christmas/lights,
 /obj/structure/sign/christmas/lights{
 	dir = 4
@@ -86940,9 +86888,6 @@
 "tzM" = (
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
-/obj/effect/auto_crayon{
-	icon_state = "six_tranquility"
-	},
 /turf/simulated/floor/tiled,
 /area/maintenance/oldbridge)
 "tAA" = (
@@ -87222,9 +87167,6 @@
 	},
 /obj/effect/floor_decal/corner/lightgrey/bordercorner,
 /obj/structure/disposalpipe/segment,
-/obj/effect/auto_crayon{
-	icon_state = "travel"
-	},
 /obj/structure/sign/christmas/wreath{
 	dir = 1
 	},
@@ -87279,16 +87221,6 @@
 /obj/item/flag/eshui,
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/medical/tankstore)
-"tXL" = (
-/obj/effect/decal/cleanable/blood,
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/lightgrey/border{
-	dir = 1
-	},
-/turf/simulated/floor/tiled,
-/area/maintenance/oldbridge)
 "tYo" = (
 /obj/effect/floor_decal/borderfloor,
 /obj/effect/floor_decal/corner/black/border,
@@ -88019,6 +87951,8 @@
 /obj/machinery/power/port_gen/pacman/super{
 	anchored = 1
 	},
+/obj/item/stack/material/uranium/five,
+/obj/item/stack/material/uranium/five,
 /turf/simulated/floor,
 /area/maintenance/oldbridge)
 "vco" = (
@@ -94610,7 +94544,7 @@ uoh
 vim
 qfh
 yjs
-cIn
+cwn
 cwn
 cwn
 cwk
@@ -95740,14 +95674,14 @@ sNP
 xsv
 viT
 iVB
-tXL
+tdB
 kZt
 dwP
 iVB
 hfq
 rBM
 cIl
-cqk
+bmU
 haL
 bhk
 aAO
@@ -96070,7 +96004,7 @@ dwP
 iVB
 vNc
 rBM
-bfg
+rBM
 jrr
 erX
 bKn
@@ -96226,13 +96160,13 @@ sNP
 bJr
 bJq
 ijJ
-cte
+tdB
 bEx
 dwP
 iVB
 awj
 akf
-qgn
+rBM
 cqk
 fgQ
 bhk
@@ -96869,14 +96803,14 @@ bbJ
 ajS
 rYo
 fiW
-hyR
+iVB
 cHk
 wDd
 kqt
 kqt
 iJx
 bEx
-bPV
+vAv
 iVB
 xkR
 eID
@@ -97193,7 +97127,7 @@ bkV
 eFK
 eFK
 dqN
-hyR
+iVB
 pVH
 gsw
 jNP
@@ -97517,7 +97451,7 @@ cti
 eFK
 cIw
 bib
-ijj
+sCm
 cRj
 bFZ
 cIv
@@ -97679,7 +97613,7 @@ mdx
 hhr
 mdx
 rsF
-hyR
+iVB
 eqc
 lLv
 yjm
