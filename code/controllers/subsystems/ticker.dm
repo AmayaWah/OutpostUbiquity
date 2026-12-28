@@ -72,7 +72,7 @@ SUBSYSTEM_DEF(ticker)
 
 	/// ### LEGACY VARS ###
 	/// Default time to wait before rebooting in desiseconds.
-	var/const/restart_timeout = 5 MINUTES
+	var/const/restart_timeout = 15 MINUTES // OutpostUbiquity edit: was 5 MINUTES
 	/// Track where we are ending game/round
 	var/end_game_state = END_GAME_NOT_OVER
 	/// Time remaining until restart in desiseconds
@@ -345,7 +345,7 @@ SUBSYSTEM_DEF(ticker)
 
 			if (mode.station_was_nuked)
 				feedback_set_details("end_proper", "nuke")
-				restart_timeleft = 1 MINUTE // No point waiting five minutes if everyone's dead.
+				restart_timeleft = 1 MINUTE // No point waiting the full wait if everyone's dead.
 				if(!delay_end)
 					to_chat(world, span_boldannounce("Rebooting due to destruction of [station_name()] in [round(restart_timeleft/600)] minute\s."))
 					last_restart_notify = world.time
