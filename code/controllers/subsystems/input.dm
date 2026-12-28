@@ -19,8 +19,9 @@ SUBSYSTEM_DEF(input)
 
 /datum/controller/subsystem/input/proc/setup_macrosets()
 	// First, let's do the snowflake keyset!
+	// OutpostUbiquity edit: Tab swaps sets clientside, so keys typed right after it aren't lost to a server round trip
 	macroset_classic_input = list(
-		"Tab" = "\"KeyDown Tab\"",
+		"Tab" = "\".winset \\\"mainwindow.macro=[SKIN_MACROSET_CLASSIC_HOTKEYS] hotkey_toggle.is-checked=true mapwindow.map.focus=true\\\"\"",
 		)
 	var/list/classic_mode_keys = list(
 		"North", "East", "South", "West",
@@ -51,9 +52,10 @@ SUBSYSTEM_DEF(input)
 
 	// FINALLY, WE CAN DO SOMETHING MORE NORMAL FOR THE SNOWFLAKE-BUT-LESS KEYSET.
 	macroset_classic_hotkey = list(
-		// No Tab of its own: "Any" sends it, and a key with its own macro would be sent twice
 		"Any" = "\"KeyDown \[\[*\]\]\"",
 		"Any+UP" = "\"KeyUp \[\[*\]\]\"",
+		// OutpostUbiquity edit: clientside, see above
+		"Tab" = "\".winset \\\"mainwindow.macro=[SKIN_MACROSET_CLASSIC_INPUT] hotkey_toggle.is-checked=false input.focus=true\\\"\"",
 		)
 
 	// Keys that stay as fixed macros in both sets

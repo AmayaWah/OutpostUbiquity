@@ -104,19 +104,6 @@
 	else
 		set_hotkeys_macro()
 
-/// Swaps between the input bar being focused and hotkeys being focused, the same as the hotkey toggle button.
-/client/proc/toggle_hotkey_mode()
-	set waitfor = FALSE
-	// A Tab press can reach us more than once, and two swaps would cancel out
-	if(world.time < last_hotkey_toggle + 2)
-		return
-	last_hotkey_toggle = world.time
-	var/to_hotkeys = winget(src, "mainwindow", "macro") == SKIN_MACROSET_CLASSIC_INPUT
-	if(to_hotkeys)
-		winset(src, null, "mainwindow.macro=[SKIN_MACROSET_CLASSIC_HOTKEYS] hotkey_toggle.is-checked=true mapwindow.map.focus=true")
-	else
-		winset(src, null, "mainwindow.macro=[SKIN_MACROSET_CLASSIC_INPUT] hotkey_toggle.is-checked=false input.focus=true")
-
 /**
   * Updates the keys that move the mob
   *

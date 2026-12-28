@@ -159,8 +159,6 @@
 	var/next_keysend_reset = 0
 	var/next_keysend_trip_reset = 0
 	var/keysend_tripped = FALSE
-	/// When the Tab key last swapped between the input bar and hotkeys
-	var/last_hotkey_toggle = 0
 
 	/// These next two vars are to apply movement for keypresses and releases made while move delayed.
 	/// Because discarding that input makes the game less responsive.

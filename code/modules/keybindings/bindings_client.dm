@@ -36,11 +36,6 @@
 		qdel(src)
 		return
 
-	// Tab swaps between the input bar and hotkeys. The server does it so the input bar can't take focus back while the key is still being handled.
-	if(_key == "Tab")
-		toggle_hotkey_mode()
-		return
-
 	if(length(keys_held) > MAX_HELD_KEYS)
 		keys_held.Cut(1,2)
 	keys_held[_key] = TRUE
