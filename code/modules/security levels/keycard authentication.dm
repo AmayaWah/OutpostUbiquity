@@ -119,12 +119,8 @@
 
 	add_fingerprint(ui.user)
 	switch(action)
-		if("delta_alert") // Outpost 21 edit - Delta alert from card slide console
-			event = "Delta alert"
-			screen = 2
-			return TRUE
 		if("red_alert")
-			event = "Red alert"
+			event = "Delta alert" // Outpost 21 edit - Delta alert from card slide console
 			screen = 2
 			return TRUE
 		if("send_rteam")
