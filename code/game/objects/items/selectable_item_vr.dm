@@ -2,7 +2,7 @@
 	name = "selectable item"
 	desc = "If you find this, you should definitely report this..."
 	icon = 'icons/obj/gifts.dmi'
-	icon_state = "gift1"
+	icon_state = "gift1_g" // OutpostUbiquity edit: icon state was renamed
 	var/preface_string = "You are about to select an item. Are you sure you want to use it and select one?"
 	var/preface_title = "selectable item"
 	var/selection_string = "Select an item:"

@@ -161,7 +161,7 @@
 	var/obj/item/gift/G = new /obj/item/gift( src.loc )
 	G.size = W.w_class
 	G.w_class = G.size + 1
-	G.icon_state = text("gift[]", G.size)
+	G.icon_state = "gift[G.size]_[pick("g","r","b","y","p")]" // OutpostUbiquity edit: the gift icon states were renamed to giftN_colour
 	G.gift = W
 	W.loc = G
 	G.add_fingerprint(user)

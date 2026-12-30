@@ -107,7 +107,7 @@
 	name = "gift"
 	desc = "A wrapped item."
 	icon = 'icons/obj/gifts.dmi'
-	icon_state = "gift3"
+	icon_state = "gift3_g" // OutpostUbiquity edit: icon state was renamed
 	var/size = 3.0
 	var/obj/item/gift = null
 	item_state = "gift"
