@@ -1,7 +1,7 @@
 /mob/living/simple_mob/creature/wendigo
 	name = "???"
 	desc = "Something that should not be."
-	icon = 'modular_outpost/icons/mob/wendigo.dmi'
+	icon = 'modular_nebula/icons/mob/wendigo.dmi'
 	icon_state = "wendigo"
 	icon_living = "wendigo"
 	icon_dead = "wendigo_dead"
